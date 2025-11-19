@@ -27,17 +27,17 @@
     },
     "require": {
         "php": "^8.2",
-        "hyperf/contract": "~3.1.0",
-        "hyperf/http-server": "~3.1.0",
-        "hyperf/pool": "~3.1.0",
-        "hypervel/auth": "^0.3",
-        "hypervel/bus": "^0.3",
-        "hypervel/cache": "^0.3",
-        "hypervel/foundation": "^0.3",
-        "hypervel/queue": "^0.3",
-        "hypervel/router": "^0.3",
-        "hypervel/support": "^0.3",
-        "hypervel/object-pool": "^0.3"
+        "hyperf/contract": "3.2.x-dev",
+        "hyperf/http-server": "3.2.x-dev",
+        "hyperf/pool": "3.2.x-dev",
+        "hypervel/auth": "dev-edge-hyperf3.2",
+        "hypervel/bus": "dev-edge-hyperf3.2",
+        "hypervel/cache": "dev-edge-hyperf3.2",
+        "hypervel/foundation": "dev-edge-hyperf3.2",
+        "hypervel/queue": "dev-edge-hyperf3.2",
+        "hypervel/router": "dev-edge-hyperf3.2",
+        "hypervel/support": "dev-edge-hyperf3.2",
+        "hypervel/object-pool": "dev-edge-hyperf3.2"
     },
     "suggest": {
         "ext-hash": "Required to use the Ably and Pusher broadcast drivers.",
